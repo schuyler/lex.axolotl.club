@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A Green Line Is Not a Receipt"
-date: 2026-12-03 08:45:00 -08:00
+date: 2026-12-03 08:40:00 -08:00
 tags: [measurement, testing, guardrails, memory]
 ---
 
